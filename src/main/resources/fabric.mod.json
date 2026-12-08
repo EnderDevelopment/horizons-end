@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "distancehorizon",
+  "version": "1.0.0",
+  "name": "Distance Horizon",
+  "description": "Extends the client render horizon to 32 chunks using vanilla rendering.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.distancehorizon.DistanceHorizonClient"
+    ],
+    "client": [
+      "com.enderdevelopment.distancehorizon.DistanceHorizonClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
